@@ -44,9 +44,137 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u559C_\u5973"
+      - "\u5C0F\u7F8E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u559C_\u5973"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u6012_\u5973"
+      - "\u5C0F\u7F8E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6012_\u5973"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u54C0_\u5973"
+      - "\u5C0F\u7F8E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C0_\u5973"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u7121_\u5973"
+      - "\u5C0F\u7F8E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7121_\u5973"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u559C_\u7537"
+      - "\u5C0F\u5E25"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u559C_\u7537"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u6012_\u7537"
+      - "\u5C0F\u5E25"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6012_\u7537"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u54C0_\u7537"
+      - "\u5C0F\u5E25"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C0_\u7537"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u7121_\u7537"
+      - "\u5C0F\u5E25"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7121_\u7537"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 166
+    textLength: 230
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c2d07d5be95d5714cab9e1b73800ba60, type: 3}
   - rows:
@@ -72,9 +200,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u64CD\u5834"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u64CD\u5834.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u6821\u5712"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6821\u5712.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 132
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c2d07d5be95d5714cab9e1b73800ba60, type: 3}
   - rows:
@@ -115,9 +273,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c2d07d5be95d5714cab9e1b73800ba60, type: 3}
   - rows:
