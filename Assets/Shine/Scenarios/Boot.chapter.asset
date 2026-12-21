@@ -49,14 +49,14 @@ MonoBehaviour:
       strings:
       - "\u559C_\u5973"
       - "\u5C0F\u7F8E"
+      - "\u559C"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u559C_\u5973"
+      - "\u559C_\u5973.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -65,14 +65,14 @@ MonoBehaviour:
       strings:
       - "\u6012_\u5973"
       - "\u5C0F\u7F8E"
+      - "\u6012"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u6012_\u5973"
+      - "\u6012_\u5973.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -81,14 +81,14 @@ MonoBehaviour:
       strings:
       - "\u54C0_\u5973"
       - "\u5C0F\u7F8E"
+      - "\u54C0"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u54C0_\u5973"
+      - "\u54C0_\u5973.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -97,14 +97,14 @@ MonoBehaviour:
       strings:
       - "\u7121_\u5973"
       - "\u5C0F\u7F8E"
+      - "\u7121"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u7121_\u5973"
+      - "\u7121_\u5973.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -113,14 +113,14 @@ MonoBehaviour:
       strings:
       - "\u559C_\u7537"
       - "\u5C0F\u5E25"
+      - "\u559C"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u559C_\u7537"
+      - "\u559C_\u7537.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -129,14 +129,14 @@ MonoBehaviour:
       strings:
       - "\u6012_\u7537"
       - "\u5C0F\u5E25"
+      - "\u6012"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u6012_\u7537"
+      - "\u6012_\u7537.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -145,14 +145,14 @@ MonoBehaviour:
       strings:
       - "\u54C0_\u7537"
       - "\u5C0F\u5E25"
+      - "\u54C0"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u54C0_\u7537"
+      - "\u54C0_\u7537.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -161,20 +161,20 @@ MonoBehaviour:
       strings:
       - "\u7121_\u7537"
       - "\u5C0F\u5E25"
+      - "\u7121"
       - 
       - 
       - 
       - 
       - 
       - 
-      - 
-      - "\u7121_\u7537"
+      - "\u7121_\u7537.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 230
+    textLength: 270
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: c2d07d5be95d5714cab9e1b73800ba60, type: 3}
   - rows:
